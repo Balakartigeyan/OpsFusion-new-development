@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+aiosqlite
+python-dotenv
+httpx
+openai
+pandas
+openpyxl
